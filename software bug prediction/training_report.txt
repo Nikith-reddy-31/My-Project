@@ -1,0 +1,88 @@
+SOFTWARE BUG PREDICTION - TRAINING REPORT
+==================================================
+Dataset: 1000 samples
+Features: 16
+Bug Rate: 80.20%
+
+MODEL PERFORMANCE SUMMARY
+------------------------------
+
+Random Forest:
+  Cross-Validation: 0.7938 (+/- 0.0285)
+  Test Accuracy:    0.8050
+  Precision:        0.8168
+  Recall:           0.9750
+  F1 Score:         0.8889
+  AUC:              0.7220
+
+SVM:
+  Cross-Validation: 0.8025 (+/- 0.0061)
+  Test Accuracy:    0.8000
+  Precision:        0.8000
+  Recall:           1.0000
+  F1 Score:         0.8889
+  AUC:              0.6256
+
+Logistic Regression:
+  Cross-Validation: 0.8025 (+/- 0.0127)
+  Test Accuracy:    0.7950
+  Precision:        0.8020
+  Recall:           0.9875
+  F1 Score:         0.8852
+  AUC:              0.6648
+
+Gradient Boosting:
+  Cross-Validation: 0.7775 (+/- 0.0437)
+  Test Accuracy:    0.7850
+  Precision:        0.8128
+  Recall:           0.9500
+  F1 Score:         0.8761
+  AUC:              0.7292
+
+Naive Bayes:
+  Cross-Validation: 0.7800 (+/- 0.0330)
+  Test Accuracy:    0.7750
+  Precision:        0.8010
+  Recall:           0.9563
+  F1 Score:         0.8718
+  AUC:              0.6492
+
+AdaBoost:
+  Cross-Validation: 0.8000 (+/- 0.0379)
+  Test Accuracy:    0.7750
+  Precision:        0.8108
+  Recall:           0.9375
+  F1 Score:         0.8696
+  AUC:              0.7127
+
+Neural Network:
+  Cross-Validation: 0.7688 (+/- 0.0395)
+  Test Accuracy:    0.7700
+  Precision:        0.8314
+  Recall:           0.8938
+  F1 Score:         0.8614
+  AUC:              0.6475
+
+Decision Tree:
+  Cross-Validation: 0.6950 (+/- 0.0947)
+  Test Accuracy:    0.7300
+  Precision:        0.8354
+  Recall:           0.8250
+  F1 Score:         0.8302
+  AUC:              0.5875
+
+BEST MODEL: Random Forest
+BEST F1 SCORE: 0.8889
+
+TOP 10 IMPORTANT FEATURES (Random Forest):
+----------------------------------------
+ 1. cyclomatic_complexity     0.1592
+ 2. test_coverage_percent     0.1368
+ 3. dependency_age_avg_days   0.1220
+ 4. developer_experience_years 0.1180
+ 5. lines_of_code             0.1113
+ 6. file_size_kb              0.1030
+ 7. code_review_score         0.0997
+ 8. num_tests                 0.0643
+ 9. num_functions             0.0505
+10. num_contributors          0.0352

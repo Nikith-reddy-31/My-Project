@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Classroom Scheduler</title>
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="left">
+      <div id="logo"><h1>CLASSROOM SCHEDULER</h1></div>
+      <div>
+        <ul>
+          <li><a href="#">View Your Batches</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="searchBox">
+      <input type="search" name="searchBar" placeholder="Search" id="searchTxt">
+      <button class="btn">Search Teacher</button>
+    </div>
+    <nav class="menu-bar">
+      <ul>
+        <li><a href="#" id="home-link">HOME</a>
+          <ul class="sub-menu" id="home-submenu">
+            <li><a href="#">Details</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </li>
+        <li><a href="#" id="schedule-link">SCHEDULE</a>
+          <ul class="sub-menu" id="schedule-submenu">
+            <li><a href="#">Morning</a></li>
+            <li><a href="#">Evening</a></li>
+          </ul>
+        </li>
+        <li><a href="#" id="teachers-link">TEACHERS</a>
+          <ul class="sub-menu" id="teachers-submenu">
+            <li><a href="#">DM</a></li>
+            <li><a href="#">BEFA</a></li>
+            <li><a href="#">SE</a></li>
+            <li><a href="#">OS</a></li>
+            <li><a href="#">FLAT</a></li>
+          </ul>
+        </li>
+        <li><a href="#" id="courses-link">COURSES</a>
+          <ul class="sub-menu" id="courses-submenu">
+            <li><a href="#">JAVA</a></li>
+            <li><a href="#">PYTHON</a></li>
+            <li><a href="#">DSA</a></li>
+            <li><a href="#">SQL</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html" id="contact-link">LOGOUT</a></li>
+      </ul>
+    </nav>
+  </nav>
+  <div class="wrapper">
+    <h1 class="heading">Schedule Your Batch</h1>
+    <label for="title" class="addingNote">Add Batch</label> <br>
+    <input name="title" id="title" type="text" placeholder="Enter batch timing"><br>
+    <label for="note-text" class="addingNote">Add a Teacher</label> <br>
+    <input name="note-text" id="note-text" type="text" placeholder="Enter teacher's name"><br>
+    <button class="note-btn">Schedule Batch</button>
+    
+    <hr class="margin-top hr">
+    <h1 class="class">Your Classes</h1>
+
+    <hr class="hr">
+    <div class="showNotes" id="notes"></div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

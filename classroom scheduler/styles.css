@@ -1,0 +1,189 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;1,300&display=swap');
+
+/* Global Reset */
+*, *::after, *::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Roboto', sans-serif; /* Set default font family */
+}
+
+/* Navbar */
+.navbar {
+    background-color: rgba(22,34,57,0.99);
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    padding: 0 20px; /* Add padding to the navbar */
+}
+
+.left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    font-size: 40px;
+    margin-right: 20px; /* Add margin to the logo */
+}
+
+ul {
+    list-style: none;
+    display: flex;
+}
+
+li {
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    border-bottom: 2px solid white;
+}
+
+/* Search Box */
+.searchBox {
+    display: flex;
+    align-items: center;
+}
+
+#searchTxt {
+    border: none;
+    padding: 5px 10px;
+}
+
+.btn {
+    border: 1px solid #111;
+    padding: 6px 19px;
+    cursor: pointer; /* Change cursor on hover */
+}
+
+.btn:hover {
+    background-color: #111;
+    color: white;
+}
+
+/* Wrapper */
+.wrapper {
+    margin: 20px; /* Add margin to the wrapper */
+}
+
+.heading {
+    padding: 10px 0;
+}
+
+.note-btn {
+    background-color: rgba(22,34,57,0.99);
+    border: none;
+    padding: 12px 27px;
+    border-radius: 25px;
+    margin: 15px 0;
+    color: white;
+    font-size: 17px;
+    cursor: pointer; /* Change cursor on hover */
+}
+
+.note-btn:hover {
+    background-color:rgba(22,34,57,0.99);
+}
+
+.class {
+    padding: 10px 0;
+}
+
+.showNotes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.card {
+    margin: 10px;
+    border: 3px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.deleteBtn {
+    background-color: rgba(22,34,57,0.99);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 19px;
+    margin-top: 10px;
+    color: white;
+    cursor: pointer; /* Change cursor on hover */
+}
+
+.deleteBtn:hover {
+    background-color: rgba(22,34,57,0.99);
+}
+
+/* Menu Bar */
+.menu-bar {
+    background-color: rgba(22,34,57,0.99);
+    padding: 10px 0;
+}
+
+.menu-bar ul {
+    list-style: none;
+    text-align: center;
+}
+
+.menu-bar ul li {
+    display: inline;
+    position: relative; /* Set position to relative for dropdown */
+}
+
+.menu-bar ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    display: block;
+}
+
+.menu-bar ul li a:hover {
+    background-color:rgba(22,34,57,0.99);
+}
+
+/* Submenu */
+.sub-menu {
+    display: none;
+    position: absolute;
+    background-color: rgba(22,34,57,0.99);
+    padding: 10px;
+    border: 1px solid rgba(22,34,57,0.99);
+    list-style: none;
+    margin: 0;
+    top: 100%; /* Position the submenu below the parent */
+    left: 0; /* Align the submenu with the parent */
+    z-index: 1;
+}
+
+.menu-bar ul li:hover .sub-menu {
+    display: block;
+}
+
+.sub-menu li {
+    display: block;
+}
+
+.sub-menu a {
+    text-decoration: none;
+    color: rgba(22,34,57,0.99);
+}
+
+.sub-menu a:hover {
+    background-color:rgba(22,34,57,0.99);
+}
